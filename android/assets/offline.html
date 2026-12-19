@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>网络连接失败 · 非正常学习</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; background: #0b0b0d; color: #f4f4f6;
+      font-family: 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+      display: flex; align-items: center; justify-content: center; padding: 22px;
+    }
+    .card {
+      width: 100%; max-width: 380px; background: #16161a; border: 1px solid #26262e;
+      border-radius: 20px; padding: 28px 22px; text-align: center;
+    }
+    .logo {
+      width: 56px; height: 56px; border-radius: 16px; background: #5b8cff;
+      display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;
+    }
+    h1 { font-size: 20px; margin: 0 0 8px; font-weight: 900; }
+    p { font-size: 13.5px; color: #9b9ba8; line-height: 1.75; margin: 0 0 20px; }
+    button {
+      width: 100%; height: 46px; border: none; border-radius: 999px;
+      background: #f2f2f4; color: #131317; font-size: 15px; font-weight: 800; cursor: pointer;
+    }
+    button:active { transform: scale(0.98); }
+    .hint { margin-top: 14px; font-size: 12px; color: #6f6f7d; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z"/>
+        <path d="M4 19a2 2 0 0 1 2-2h13"/>
+      </svg>
+    </div>
+    <h1>网络连接失败</h1>
+    <p>无法连接到「非正常学习」服务器，请检查网络连接后重试。</p>
+    <button id="retry" type="button">重新加载</button>
+    <div class="hint">如果持续无法连接，请稍后再试或检查手机网络设置。</div>
+  </div>
+  <script>
+    document.getElementById('retry').addEventListener('click', function () {
+      try {
+        if (window.StudyHubAndroid && window.StudyHubAndroid.reload) {
+          window.StudyHubAndroid.reload();
+        } else {
+          location.href = '__DEFAULT_URL__';
+        }
+      } catch (e) {
+        location.href = '__DEFAULT_URL__';
+      }
+    });
+  </script>
+</body>
+</html>

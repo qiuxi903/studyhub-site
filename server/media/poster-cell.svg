@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="600" viewBox="0 0 480 600">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#d9ece7" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="600" fill="#f3f8f7"/>
+  <rect width="480" height="600" fill="url(#grid)" opacity="0.8"/>
+  <!-- 细胞膜 -->
+  <ellipse cx="240" cy="230" rx="168" ry="150" fill="#d9f4ee" stroke="#1fb6a6" stroke-width="6"/>
+  <ellipse cx="240" cy="230" rx="152" ry="134" fill="none" stroke="#63d6c8" stroke-width="3" stroke-dasharray="10 8"/>
+  <!-- 细胞核 -->
+  <circle cx="218" cy="214" r="52" fill="#7cc8f8" stroke="#2f80ed" stroke-width="4"/>
+  <circle cx="206" cy="204" r="14" fill="#2f80ed" opacity="0.65"/>
+  <!-- 线粒体 -->
+  <g transform="rotate(-24 330 270)">
+    <ellipse cx="330" cy="270" rx="40" ry="18" fill="#ffb3c1" stroke="#e0539a" stroke-width="3"/>
+    <path d="M304 270 Q316 260 328 270 T352 270" fill="none" stroke="#e0539a" stroke-width="3"/>
+  </g>
+  <!-- 叶绿体 -->
+  <g transform="rotate(20 152 300)">
+    <ellipse cx="152" cy="300" rx="36" ry="17" fill="#9be7a8" stroke="#22b46b" stroke-width="3"/>
+    <line x1="132" y1="300" x2="172" y2="300" stroke="#22b46b" stroke-width="3"/>
+  </g>
+  <!-- 内质网 -->
+  <path d="M118 170 Q80 210 112 250" fill="none" stroke="#8b5cf6" stroke-width="5" stroke-linecap="round"/>
+  <!-- 标注 -->
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="700" fill="#0f766e">
+    <line x1="218" y1="162" x2="218" y2="108" stroke="#0f766e" stroke-width="2"/>
+    <text x="192" y="98">细胞核</text>
+    <line x1="356" y1="240" x2="410" y2="200" stroke="#0f766e" stroke-width="2"/>
+    <text x="404" y="190">线粒体</text>
+    <line x1="126" y1="312" x2="76" y2="356" stroke="#0f766e" stroke-width="2"/>
+    <text x="34" y="378">叶绿体</text>
+  </g>
+  <!-- 标题 -->
+  <text x="40" y="508" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="76" font-weight="900" fill="#0f172a" stroke="#ffffff" stroke-width="10" paint-order="stroke">细胞结构</text>
+  <rect x="40" y="530" width="176" height="44" rx="10" fill="#1fb6a6"/>
+  <text x="56" y="561" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="28" font-weight="800" fill="#ffffff">图解速记</text>
+</svg>

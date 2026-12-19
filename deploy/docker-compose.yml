@@ -1,0 +1,34 @@
+# 非正常学习 · Docker Compose
+# 用法（在项目根目录执行）：
+#   docker compose -f deploy/docker-compose.yml up -d --build
+#   docker compose -f deploy/docker-compose.yml logs -f
+# 访问：http://服务器IP:18090
+# 国内依赖加速：deploy/.env 里设置 NPM_REGISTRY / GOPROXY（见 README）
+# 数据：SQLite 数据库保存在宿主机 deploy/data/（容器内 /app/data）；
+#       首次启动如果同目录有旧版 store.json，会自动迁移为 store.db 并保留旧文件备份。
+# 注意：数据层是「单实例」（进程内缓存 + SQLite），不要 --scale 起多个副本。
+services:
+  studyhub:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      args:
+        NPM_REGISTRY: ${NPM_REGISTRY:-https://registry.npmjs.org}
+        GOPROXY: ${GOPROXY:-https://goproxy.cn,https://proxy.golang.org,direct}
+    image: studyhub:latest
+    container_name: studyhub
+    restart: unless-stopped
+    ports:
+      # 若前面还有 Nginx 反向代理，建议改成 "127.0.0.1:18090:18090" 只监听本机
+      - "18090:18090"
+    volumes:
+      # 用户数据持久化（store.db + WAL）；备份/迁移拷贝整个目录即可
+      - ./data:/app/data
+    environment:
+      - TZ=Asia/Shanghai
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:18090/api/health >/dev/null 2>&1 || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s

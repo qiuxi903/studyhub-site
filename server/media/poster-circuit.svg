@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="600" viewBox="0 0 480 600">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#e3dff0" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="600" fill="#f6f5fa"/>
+  <rect width="480" height="600" fill="url(#grid)" opacity="0.8"/>
+  <!-- 电路 -->
+  <g fill="none" stroke="#3b2f63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="90" y="120" width="300" height="230" rx="8"/>
+    <!-- 电池 -->
+    <line x1="90" y1="215" x2="90" y2="255" stroke="#f6f5fa" stroke-width="14"/>
+    <line x1="76" y1="226" x2="104" y2="226" stroke="#3b2f63" stroke-width="5"/>
+    <line x1="84" y1="244" x2="96" y2="244" stroke="#3b2f63" stroke-width="8"/>
+    <text x="40" y="246" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="800" fill="#3b2f63">E</text>
+    <!-- 电阻 -->
+    <rect x="196" y="106" width="88" height="28" rx="4" fill="#ffffff" stroke="#3b2f63" stroke-width="5"/>
+    <text x="216" y="92" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="800" fill="#3b2f63">R1</text>
+    <!-- 开关 -->
+    <circle cx="330" cy="120" r="6" fill="#3b2f63"/>
+    <circle cx="390" cy="120" r="6" fill="#3b2f63"/>
+    <line x1="336" y1="118" x2="392" y2="150" stroke="#8b5cf6"/>
+    <!-- 电流表 -->
+    <circle cx="390" cy="295" r="30" fill="#ffffff" stroke="#3b2f63" stroke-width="5"/>
+    <text x="376" y="305" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="28" font-weight="900" fill="#8b5cf6">A</text>
+    <!-- 电流方向 -->
+    <path d="M230 350 L280 350" stroke="#8b5cf6" stroke-width="4"/>
+    <polygon points="280,343 296,350 280,357" fill="#8b5cf6"/>
+  </g>
+  <text x="200" y="390" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#6b5b95">I = E / (R + r)</text>
+  <!-- 标题 -->
+  <text x="40" y="508" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="76" font-weight="900" fill="#0f172a" stroke="#ffffff" stroke-width="10" paint-order="stroke">电路分析</text>
+  <rect x="40" y="530" width="176" height="44" rx="10" fill="#8b5cf6"/>
+  <text x="56" y="561" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="28" font-weight="800" fill="#ffffff">方法精讲</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="600" viewBox="0 0 480 600">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#f1dde8" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="600" fill="#fbf4f7"/>
+  <rect width="480" height="600" fill="url(#grid)" opacity="0.8"/>
+  <!-- DNA 双螺旋 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M130 80 C 300 120, 180 180, 350 220 C 180 260, 300 320, 130 360" stroke="#e0539a" stroke-width="11"/>
+    <path d="M350 80 C 180 120, 300 180, 130 220 C 300 260, 180 320, 350 360" stroke="#7c3aed" stroke-width="11"/>
+    <!-- 碱基对横档 -->
+    <g stroke="#94a3b8" stroke-width="5">
+      <line x1="176" y1="112" x2="304" y2="112"/>
+      <line x1="200" y1="145" x2="280" y2="145"/>
+      <line x1="200" y1="195" x2="280" y2="195"/>
+      <line x1="176" y1="228" x2="304" y2="228"/>
+      <line x1="176" y1="252" x2="304" y2="252"/>
+      <line x1="200" y1="285" x2="280" y2="285"/>
+      <line x1="200" y1="335" x2="280" y2="335"/>
+    </g>
+  </g>
+  <!-- 碱基字母 -->
+  <g font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="900">
+    <text x="146" y="102" fill="#e0539a">A</text><text x="316" y="102" fill="#7c3aed">T</text>
+    <text x="146" y="242" fill="#e0539a">G</text><text x="316" y="242" fill="#7c3aed">C</text>
+    <text x="146" y="380" fill="#e0539a">A</text><text x="316" y="380" fill="#7c3aed">T</text>
+  </g>
+  <!-- 遗传图解 -->
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#9d174d">
+    <rect x="72" y="402" width="336" height="40" rx="10" fill="#ffffff" stroke="#f3a8c8" stroke-width="2"/>
+    <text x="132" y="430">Aa × Aa → 3A_ : 1aa</text>
+  </g>
+  <!-- 标题 -->
+  <text x="40" y="508" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="76" font-weight="900" fill="#0f172a" stroke="#ffffff" stroke-width="10" paint-order="stroke">遗传规律</text>
+  <rect x="40" y="530" width="176" height="44" rx="10" fill="#e0539a"/>
+  <text x="56" y="561" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="28" font-weight="800" fill="#ffffff">解题技巧</text>
+</svg>

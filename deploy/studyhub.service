@@ -1,0 +1,26 @@
+# 非正常学习 systemd 服务示例
+# 假设部署目录为 /opt/studyhub（含 studyhub-server、web/dist、data/）
+# 安装：
+#   sudo cp deploy/studyhub.service /etc/systemd/system/studyhub.service
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now studyhub
+#   sudo systemctl status studyhub
+
+[Unit]
+Description=StudyHub (非正常学习) server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/studyhub
+# 数据使用 SQLite：-data 指向 store.db；如果旁边有旧版 store.json，首次启动会自动迁移。
+ExecStart=/opt/studyhub/studyhub-server -addr :18090 -web web/dist -data /opt/studyhub/data/store.db
+Restart=always
+RestartSec=3
+Environment=TZ=Asia/Shanghai
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

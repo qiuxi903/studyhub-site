@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="600" viewBox="0 0 480 600">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#dde3ec" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#e5484d"/>
+    </marker>
+  </defs>
+  <rect width="480" height="600" fill="#f5f6f8"/>
+  <rect width="480" height="600" fill="url(#grid)" opacity="0.8"/>
+  <!-- 斜面 -->
+  <polygon points="70,420 400,420 400,190" fill="#dbe7f5" stroke="#7c93b5" stroke-width="4"/>
+  <line x1="70" y1="420" x2="400" y2="420" stroke="#5a6f8f" stroke-width="6"/>
+  <!-- 物块 -->
+  <g transform="rotate(-30 280 268)">
+    <rect x="240" y="228" width="84" height="58" rx="6" fill="#ffd166" stroke="#b8860b" stroke-width="4"/>
+  </g>
+  <!-- 力箭头 -->
+  <line x1="282" y1="262" x2="282" y2="150" stroke="#e5484d" stroke-width="6" marker-end="url(#arrow)"/>
+  <text x="294" y="156" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="26" font-weight="800" fill="#e5484d">N</text>
+  <line x1="282" y1="262" x2="282" y2="410" stroke="#2f80ed" stroke-width="6" marker-end="url(#arrow)"/>
+  <text x="294" y="398" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="26" font-weight="800" fill="#2f80ed">G</text>
+  <line x1="282" y1="262" x2="406" y2="334" stroke="#1fa99a" stroke-width="6" marker-end="url(#arrow)"/>
+  <text x="398" y="372" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="26" font-weight="800" fill="#1fa99a">F</text>
+  <line x1="282" y1="262" x2="180" y2="318" stroke="#8b5cf6" stroke-width="6" marker-end="url(#arrow)"/>
+  <text x="146" y="306" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="26" font-weight="800" fill="#8b5cf6">f</text>
+  <!-- 角度 -->
+  <path d="M118 420 A48 48 0 0 0 112 392" fill="none" stroke="#5a6f8f" stroke-width="3"/>
+  <text x="124" y="400" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#5a6f8f">θ</text>
+  <!-- 标题 -->
+  <text x="40" y="508" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="76" font-weight="900" fill="#0f172a" stroke="#ffffff" stroke-width="10" paint-order="stroke">受力分析</text>
+  <rect x="40" y="530" width="176" height="44" rx="10" fill="#e5484d"/>
+  <text x="56" y="561" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="28" font-weight="800" fill="#ffffff">专题突破</text>
+</svg>

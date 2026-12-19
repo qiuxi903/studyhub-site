@@ -1,0 +1,3446 @@
+{
+  "site": {
+    "name": "非正常学习",
+    "slogan": "把不会的，变成会的",
+    "countdown": "2027-06-07",
+    "icp": "示例站点 · 仅供学习演示"
+  },
+  "nav": [
+    {
+      "key": "home",
+      "label": "首页",
+      "to": "/"
+    },
+    {
+      "key": "grade1",
+      "label": "高一",
+      "to": "/c/grade1"
+    },
+    {
+      "key": "grade2",
+      "label": "高二",
+      "to": "/c/grade2"
+    },
+    {
+      "key": "grade3",
+      "label": "高三",
+      "to": "/c/grade3"
+    },
+    {
+      "key": "gaokao",
+      "label": "高考专题",
+      "to": "/c/gaokao"
+    },
+    {
+      "key": "tools",
+      "label": "学科工具",
+      "to": "/tools"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "chinese",
+      "name": "语文知识",
+      "icon": "tag",
+      "color": [
+        "#ff5f7e",
+        "#ff5f7e"
+      ],
+      "intro": "文言、古诗、阅读与写作，把零散的语文知识串成体系。",
+      "topics": [
+        "chinese-wenyan",
+        "chinese-gushi",
+        "chinese-xiandai",
+        "chinese-yuyan",
+        "chinese-mingzhu",
+        "chinese-zuowen",
+        "chinese-xiezuo",
+        "chinese-changshi",
+        "chinese-gaokao"
+      ],
+      "extra": []
+    },
+    {
+      "id": "math",
+      "name": "数学知识",
+      "icon": "sigma",
+      "color": [
+        "#21b6a8",
+        "#21b6a8"
+      ],
+      "intro": "从集合到导数，用题型和模型把高中数学算明白。",
+      "topics": [
+        "math-jihe",
+        "math-liti",
+        "math-jiexi",
+        "math-shulie",
+        "math-daoshu",
+        "math-sanjiao",
+        "math-tongji",
+        "math-jiqiao",
+        "math-gongshi",
+        "math-gaokao"
+      ],
+      "extra": []
+    },
+    {
+      "id": "physics",
+      "name": "物理知识",
+      "icon": "atom",
+      "color": [
+        "#f59a2b",
+        "#f59a2b"
+      ],
+      "intro": "模型、受力、能量与场，物理提分靠的是图景。",
+      "topics": [
+        "physics-lixue",
+        "physics-dianci",
+        "physics-rexue",
+        "physics-guangxue",
+        "physics-yuanzi",
+        "physics-shiyan",
+        "physics-zongjie",
+        "physics-fangfa",
+        "physics-yicuoti",
+        "physics-gaokao"
+      ],
+      "extra": [
+        "physics-niudun",
+        "physics-yunbian",
+        "physics-yuanzhou",
+        "physics-dongliang",
+        "physics-pingpao",
+        "physics-ganying"
+      ]
+    },
+    {
+      "id": "chemistry",
+      "name": "化学知识",
+      "icon": "flask",
+      "color": [
+        "#34b96a",
+        "#34b96a"
+      ],
+      "intro": "反应原理、结构与有机，化学靠实验与规律双向验证。",
+      "topics": [
+        "chemistry-fanying",
+        "chemistry-jiegou",
+        "chemistry-youji",
+        "chemistry-shiyan",
+        "chemistry-zhouqi",
+        "chemistry-jisuan",
+        "chemistry-tuiduan",
+        "chemistry-fangcheng",
+        "chemistry-gaokao"
+      ],
+      "extra": []
+    },
+    {
+      "id": "biology",
+      "name": "生物知识",
+      "icon": "dna",
+      "color": [
+        "#3d9bf0",
+        "#3d9bf0"
+      ],
+      "intro": "细胞、遗传、稳态与生态，生物是理科里的“背多分”。",
+      "topics": [
+        "biology-xibao",
+        "biology-yichuan",
+        "biology-wentai",
+        "biology-huanjing",
+        "biology-shiyan",
+        "biology-tubiao",
+        "biology-bixiu",
+        "biology-gaokao"
+      ],
+      "extra": [
+        "biology-guanghe",
+        "biology-jiyin",
+        "biology-shengtai",
+        "biology-huxi",
+        "biology-jinhua",
+        "biology-qunluo",
+        "biology-yichuan-guilv",
+        "biology-shiyan-hot"
+      ]
+    },
+    {
+      "id": "english",
+      "name": "英语知识",
+      "icon": "book",
+      "color": [
+        "#8f7bf5",
+        "#8f7bf5"
+      ],
+      "intro": "词汇、语法到读写，英语的分数藏在日复一日里。",
+      "topics": [
+        "english-cihui",
+        "english-yufa",
+        "english-wanxing",
+        "english-yuedu",
+        "english-qixuanwu",
+        "english-shumian",
+        "english-tingli",
+        "english-gaiou",
+        "english-duanyu",
+        "english-gaokao"
+      ],
+      "extra": []
+    },
+    {
+      "id": "politics",
+      "name": "政治知识",
+      "icon": "scale",
+      "color": [
+        "#e05a6a",
+        "#e05a6a"
+      ],
+      "intro": "时政与教材双线，答题要的是术语与层次。",
+      "topics": [
+        "politics-jingji",
+        "politics-zhengzhi",
+        "politics-wenhua",
+        "politics-zhexue",
+        "politics-shizheng",
+        "politics-moban",
+        "politics-xuanze",
+        "politics-gaokao"
+      ],
+      "extra": []
+    },
+    {
+      "id": "history",
+      "name": "历史知识",
+      "icon": "scroll",
+      "color": [
+        "#c9922e",
+        "#c9922e"
+      ],
+      "intro": "时间轴 + 史料 = 历史题的满分路径。",
+      "topics": [
+        "history-zhongguo-gudai",
+        "history-zhongguo-jindai",
+        "history-shijie-gudai",
+        "history-shijie-jindai",
+        "history-shiliao",
+        "history-shikong",
+        "history-kaodian",
+        "history-gaokao"
+      ],
+      "extra": []
+    },
+    {
+      "id": "geography",
+      "name": "地理知识",
+      "icon": "globe",
+      "color": [
+        "#1fa9a0",
+        "#1fa9a0"
+      ],
+      "intro": "看图、析因、定区位，地理是文综的得分快车道。",
+      "topics": [
+        "geography-diqiu",
+        "geography-daqi",
+        "geography-dimao",
+        "geography-renkou",
+        "geography-chanye",
+        "geography-quyu",
+        "geography-dutu",
+        "geography-gaokao"
+      ],
+      "extra": []
+    },
+    {
+      "id": "method",
+      "name": "学习方法",
+      "icon": "bulb",
+      "color": [
+        "#5b7bf0",
+        "#5b7bf0"
+      ],
+      "intro": "方法比努力更重要：时间、错题、记忆与心态。",
+      "topics": [
+        "method-shijian",
+        "method-cuoti",
+        "method-jiyi",
+        "method-fanqie",
+        "method-celue",
+        "method-xintai",
+        "method-gongju"
+      ],
+      "extra": []
+    }
+  ],
+  "topics": [
+    {
+      "id": "chinese-wenyan",
+      "subject": "chinese",
+      "name": "文言文阅读",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "实词、虚词、句式、翻译四条线，逐句拆解文言文阅读的提分路径。",
+      "points": [
+        "先读题干，圈出“赏析 / 概括 / 作用 / 含义”等设问关键词，再带问题回读文本。",
+        "建立自己的素材或实词词库，每天复习 10 条，比一次性背 100 条有效。",
+        "主观题分点作答，做到“术语 + 原文依据 + 分析”三件套齐全。",
+        "限时训练结束后必须复盘失分点，把同类题的答题模板固定下来。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 3200,
+      "order": 0
+    },
+    {
+      "id": "chinese-gushi",
+      "subject": "chinese",
+      "name": "古诗鉴赏",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "意象、手法、情感三层拆解，配 20 首高频古诗的鉴赏模板。",
+      "points": [
+        "建立自己的素材或实词词库，每天复习 10 条，比一次性背 100 条有效。",
+        "主观题分点作答，做到“术语 + 原文依据 + 分析”三件套齐全。",
+        "限时训练结束后必须复盘失分点，把同类题的答题模板固定下来。",
+        "把古诗鉴赏与近三年高考真题对照，归纳命题角度的变化。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 4177,
+      "order": 1
+    },
+    {
+      "id": "chinese-xiandai",
+      "subject": "chinese",
+      "name": "现代文阅读",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "现代文阅读不是靠感觉：先把题型归类，再练答案结构。",
+      "points": [
+        "主观题分点作答，做到“术语 + 原文依据 + 分析”三件套齐全。",
+        "限时训练结束后必须复盘失分点，把同类题的答题模板固定下来。",
+        "把现代文阅读与近三年高考真题对照，归纳命题角度的变化。",
+        "先读题干，圈出“赏析 / 概括 / 作用 / 含义”等设问关键词，再带问题回读文本。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 5154,
+      "order": 2
+    },
+    {
+      "id": "chinese-yuyan",
+      "subject": "chinese",
+      "name": "语言文字运用",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从设问出发回看文本，把语言文字运用的答题路径拆成可复用的三步。",
+      "points": [
+        "限时训练结束后必须复盘失分点，把同类题的答题模板固定下来。",
+        "把语言文字运用与近三年高考真题对照，归纳命题角度的变化。",
+        "先读题干，圈出“赏析 / 概括 / 作用 / 含义”等设问关键词，再带问题回读文本。",
+        "建立自己的素材或实词词库，每天复习 10 条，比一次性背 100 条有效。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 6131,
+      "order": 3
+    },
+    {
+      "id": "chinese-mingzhu",
+      "subject": "chinese",
+      "name": "名著阅读",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2"
+      ],
+      "brief": "精讲名著阅读的高频考法，配原文片段与标准答案对照。",
+      "points": [
+        "把名著阅读与近三年高考真题对照，归纳命题角度的变化。",
+        "先读题干，圈出“赏析 / 概括 / 作用 / 含义”等设问关键词，再带问题回读文本。",
+        "建立自己的素材或实词词库，每天复习 10 条，比一次性背 100 条有效。",
+        "主观题分点作答，做到“术语 + 原文依据 + 分析”三件套齐全。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 7108,
+      "order": 4
+    },
+    {
+      "id": "chinese-zuowen",
+      "subject": "chinese",
+      "name": "作文素材",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "作文素材不是靠感觉：先把题型归类，再练答案结构。",
+      "points": [
+        "先读题干，圈出“赏析 / 概括 / 作用 / 含义”等设问关键词，再带问题回读文本。",
+        "建立自己的素材或实词词库，每天复习 10 条，比一次性背 100 条有效。",
+        "主观题分点作答，做到“术语 + 原文依据 + 分析”三件套齐全。",
+        "限时训练结束后必须复盘失分点，把同类题的答题模板固定下来。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 8085,
+      "order": 5
+    },
+    {
+      "id": "chinese-xiezuo",
+      "subject": "chinese",
+      "name": "写作技巧",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从设问出发回看文本，把写作技巧的答题路径拆成可复用的三步。",
+      "points": [
+        "建立自己的素材或实词词库，每天复习 10 条，比一次性背 100 条有效。",
+        "主观题分点作答，做到“术语 + 原文依据 + 分析”三件套齐全。",
+        "限时训练结束后必须复盘失分点，把同类题的答题模板固定下来。",
+        "把写作技巧与近三年高考真题对照，归纳命题角度的变化。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 9062,
+      "order": 6
+    },
+    {
+      "id": "chinese-changshi",
+      "subject": "chinese",
+      "name": "文学常识",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "精讲文学常识的高频考法，配原文片段与标准答案对照。",
+      "points": [
+        "主观题分点作答，做到“术语 + 原文依据 + 分析”三件套齐全。",
+        "限时训练结束后必须复盘失分点，把同类题的答题模板固定下来。",
+        "把文学常识与近三年高考真题对照，归纳命题角度的变化。",
+        "先读题干，圈出“赏析 / 概括 / 作用 / 含义”等设问关键词，再带问题回读文本。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 10039,
+      "order": 7
+    },
+    {
+      "id": "chinese-gaokao",
+      "subject": "chinese",
+      "name": "高考真题",
+      "icon": "",
+      "featured": false,
+      "hot": true,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "高考真题不是靠感觉：先把题型归类，再练答案结构。",
+      "points": [
+        "限时训练结束后必须复盘失分点，把同类题的答题模板固定下来。",
+        "把高考真题与近三年高考真题对照，归纳命题角度的变化。",
+        "先读题干，圈出“赏析 / 概括 / 作用 / 含义”等设问关键词，再带问题回读文本。",
+        "建立自己的素材或实词词库，每天复习 10 条，比一次性背 100 条有效。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 11016,
+      "order": 8
+    },
+    {
+      "id": "math-jihe",
+      "subject": "math",
+      "name": "集合与函数",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1"
+      ],
+      "brief": "用“条件—目标—桥梁”三问拆解集合与函数，建立可迁移的解题模型。",
+      "points": [
+        "错题按“知识漏洞 / 方法缺失 / 计算失误”三类归档，针对性补漏。",
+        "先画图、先列条件，把文字语言翻译成符号语言，再动手计算。",
+        "分类讨论要写清“为什么分类、分类标准是什么、每类结果如何合并”。",
+        "计算过程保留中间步骤，检查量纲、范围与端点，避免会而不对。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 11993,
+      "order": 9
+    },
+    {
+      "id": "math-liti",
+      "subject": "math",
+      "name": "立体几何",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2"
+      ],
+      "brief": "空间向量法与几何法双线并行，专治立体几何“看得见算不出”。",
+      "points": [
+        "先画图、先列条件，把文字语言翻译成符号语言，再动手计算。",
+        "分类讨论要写清“为什么分类、分类标准是什么、每类结果如何合并”。",
+        "计算过程保留中间步骤，检查量纲、范围与端点，避免会而不对。",
+        "整理立体几何的三类母题及变式，每类至少手写两遍完整过程。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 12970,
+      "order": 10
+    },
+    {
+      "id": "math-jiexi",
+      "subject": "math",
+      "name": "解析几何",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从一道母题出发，延伸到解析几何的典型变式与易错点。",
+      "points": [
+        "分类讨论要写清“为什么分类、分类标准是什么、每类结果如何合并”。",
+        "计算过程保留中间步骤，检查量纲、范围与端点，避免会而不对。",
+        "整理解析几何的三类母题及变式，每类至少手写两遍完整过程。",
+        "错题按“知识漏洞 / 方法缺失 / 计算失误”三类归档，针对性补漏。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 13947,
+      "order": 11
+    },
+    {
+      "id": "math-shulie",
+      "subject": "math",
+      "name": "数列",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade2",
+        "grade3"
+      ],
+      "brief": "用“条件—目标—桥梁”三问拆解数列，建立可迁移的解题模型。",
+      "points": [
+        "计算过程保留中间步骤，检查量纲、范围与端点，避免会而不对。",
+        "整理数列的三类母题及变式，每类至少手写两遍完整过程。",
+        "错题按“知识漏洞 / 方法缺失 / 计算失误”三类归档，针对性补漏。",
+        "先画图、先列条件，把文字语言翻译成符号语言，再动手计算。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 14924,
+      "order": 12
+    },
+    {
+      "id": "math-daoshu",
+      "subject": "math",
+      "name": "导数",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从切线到单调性、极值、恒成立，导数大题的固定套路一次讲透。",
+      "points": [
+        "整理导数的三类母题及变式，每类至少手写两遍完整过程。",
+        "错题按“知识漏洞 / 方法缺失 / 计算失误”三类归档，针对性补漏。",
+        "先画图、先列条件，把文字语言翻译成符号语言，再动手计算。",
+        "分类讨论要写清“为什么分类、分类标准是什么、每类结果如何合并”。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 15901,
+      "order": 13
+    },
+    {
+      "id": "math-sanjiao",
+      "subject": "math",
+      "name": "三角函数",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从一道母题出发，延伸到三角函数的典型变式与易错点。",
+      "points": [
+        "错题按“知识漏洞 / 方法缺失 / 计算失误”三类归档，针对性补漏。",
+        "先画图、先列条件，把文字语言翻译成符号语言，再动手计算。",
+        "分类讨论要写清“为什么分类、分类标准是什么、每类结果如何合并”。",
+        "计算过程保留中间步骤，检查量纲、范围与端点，避免会而不对。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 16878,
+      "order": 14
+    },
+    {
+      "id": "math-tongji",
+      "subject": "math",
+      "name": "统计概率",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用“条件—目标—桥梁”三问拆解统计概率，建立可迁移的解题模型。",
+      "points": [
+        "先画图、先列条件，把文字语言翻译成符号语言，再动手计算。",
+        "分类讨论要写清“为什么分类、分类标准是什么、每类结果如何合并”。",
+        "计算过程保留中间步骤，检查量纲、范围与端点，避免会而不对。",
+        "整理统计概率的三类母题及变式，每类至少手写两遍完整过程。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 17855,
+      "order": 15
+    },
+    {
+      "id": "math-jiqiao",
+      "subject": "math",
+      "name": "解题技巧",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "解题技巧的核心不是公式记忆，而是把图形、代数与分类讨论连起来。",
+      "points": [
+        "分类讨论要写清“为什么分类、分类标准是什么、每类结果如何合并”。",
+        "计算过程保留中间步骤，检查量纲、范围与端点，避免会而不对。",
+        "整理解题技巧的三类母题及变式，每类至少手写两遍完整过程。",
+        "错题按“知识漏洞 / 方法缺失 / 计算失误”三类归档，针对性补漏。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 18832,
+      "order": 16
+    },
+    {
+      "id": "math-gongshi",
+      "subject": "math",
+      "name": "公式定理",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从一道母题出发，延伸到公式定理的典型变式与易错点。",
+      "points": [
+        "计算过程保留中间步骤，检查量纲、范围与端点，避免会而不对。",
+        "整理公式定理的三类母题及变式，每类至少手写两遍完整过程。",
+        "错题按“知识漏洞 / 方法缺失 / 计算失误”三类归档，针对性补漏。",
+        "先画图、先列条件，把文字语言翻译成符号语言，再动手计算。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 19809,
+      "order": 17
+    },
+    {
+      "id": "math-gaokao",
+      "subject": "math",
+      "name": "高考真题",
+      "icon": "",
+      "featured": false,
+      "hot": true,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用“条件—目标—桥梁”三问拆解高考真题，建立可迁移的解题模型。",
+      "points": [
+        "整理高考真题的三类母题及变式，每类至少手写两遍完整过程。",
+        "错题按“知识漏洞 / 方法缺失 / 计算失误”三类归档，针对性补漏。",
+        "先画图、先列条件，把文字语言翻译成符号语言，再动手计算。",
+        "分类讨论要写清“为什么分类、分类标准是什么、每类结果如何合并”。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 20786,
+      "order": 18
+    },
+    {
+      "id": "physics-lixue",
+      "subject": "physics",
+      "name": "力学",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "受力分析、运动学与牛顿定律的组合拳，力学板块的地基。",
+      "points": [
+        "把力学的典型模型整理成图卡，考前只看图与关键方程。",
+        "先确定研究对象与参考系，再按“重力 → 弹力 → 摩擦力 → 其他力”的顺序画受力图。",
+        "把复杂过程拆成若干阶段，标出每个阶段的初末状态与已知量。",
+        "优先考虑能量与动量关系，能避开中间过程时不要硬算加速度。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 21763,
+      "order": 19
+    },
+    {
+      "id": "physics-dianci",
+      "subject": "physics",
+      "name": "电磁学",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "电场、磁场、电磁感应一张图串起来，掌握“场—力—能”的转换。",
+      "points": [
+        "先确定研究对象与参考系，再按“重力 → 弹力 → 摩擦力 → 其他力”的顺序画受力图。",
+        "把复杂过程拆成若干阶段，标出每个阶段的初末状态与已知量。",
+        "优先考虑能量与动量关系，能避开中间过程时不要硬算加速度。",
+        "结果必须带回原方程检验符号与数量级，必要时用量纲分析排查。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 22740,
+      "order": 20
+    },
+    {
+      "id": "physics-rexue",
+      "subject": "physics",
+      "name": "热学",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "把热学画成受力图或过程图，再列方程——物理题的通用起点。",
+      "points": [
+        "把复杂过程拆成若干阶段，标出每个阶段的初末状态与已知量。",
+        "优先考虑能量与动量关系，能避开中间过程时不要硬算加速度。",
+        "结果必须带回原方程检验符号与数量级，必要时用量纲分析排查。",
+        "把热学的典型模型整理成图卡，考前只看图与关键方程。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 23717,
+      "order": 21
+    },
+    {
+      "id": "physics-guangxue",
+      "subject": "physics",
+      "name": "光学",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用模型法讲透光学：对象、过程、状态量与守恒量。",
+      "points": [
+        "优先考虑能量与动量关系，能避开中间过程时不要硬算加速度。",
+        "结果必须带回原方程检验符号与数量级，必要时用量纲分析排查。",
+        "把光学的典型模型整理成图卡，考前只看图与关键方程。",
+        "先确定研究对象与参考系，再按“重力 → 弹力 → 摩擦力 → 其他力”的顺序画受力图。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 3694,
+      "order": 22
+    },
+    {
+      "id": "physics-yuanzi",
+      "subject": "physics",
+      "name": "原子物理",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "原子物理高频失分点集中在过程拆分与方向判断，本节逐一拆解。",
+      "points": [
+        "结果必须带回原方程检验符号与数量级，必要时用量纲分析排查。",
+        "把原子物理的典型模型整理成图卡，考前只看图与关键方程。",
+        "先确定研究对象与参考系，再按“重力 → 弹力 → 摩擦力 → 其他力”的顺序画受力图。",
+        "把复杂过程拆成若干阶段，标出每个阶段的初末状态与已知量。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 4671,
+      "order": 23
+    },
+    {
+      "id": "physics-shiyan",
+      "subject": "physics",
+      "name": "实验探究",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "把实验探究画成受力图或过程图，再列方程——物理题的通用起点。",
+      "points": [
+        "把实验探究的典型模型整理成图卡，考前只看图与关键方程。",
+        "先确定研究对象与参考系，再按“重力 → 弹力 → 摩擦力 → 其他力”的顺序画受力图。",
+        "把复杂过程拆成若干阶段，标出每个阶段的初末状态与已知量。",
+        "优先考虑能量与动量关系，能避开中间过程时不要硬算加速度。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 5648,
+      "order": 24
+    },
+    {
+      "id": "physics-zongjie",
+      "subject": "physics",
+      "name": "知识点总结",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用模型法讲透知识点总结：对象、过程、状态量与守恒量。",
+      "points": [
+        "先确定研究对象与参考系，再按“重力 → 弹力 → 摩擦力 → 其他力”的顺序画受力图。",
+        "把复杂过程拆成若干阶段，标出每个阶段的初末状态与已知量。",
+        "优先考虑能量与动量关系，能避开中间过程时不要硬算加速度。",
+        "结果必须带回原方程检验符号与数量级，必要时用量纲分析排查。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 6625,
+      "order": 25
+    },
+    {
+      "id": "physics-fangfa",
+      "subject": "physics",
+      "name": "解题方法",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "解题方法高频失分点集中在过程拆分与方向判断，本节逐一拆解。",
+      "points": [
+        "把复杂过程拆成若干阶段，标出每个阶段的初末状态与已知量。",
+        "优先考虑能量与动量关系，能避开中间过程时不要硬算加速度。",
+        "结果必须带回原方程检验符号与数量级，必要时用量纲分析排查。",
+        "把解题方法的典型模型整理成图卡，考前只看图与关键方程。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 7602,
+      "order": 26
+    },
+    {
+      "id": "physics-yicuoti",
+      "subject": "physics",
+      "name": "易错题",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "把易错题画成受力图或过程图，再列方程——物理题的通用起点。",
+      "points": [
+        "优先考虑能量与动量关系，能避开中间过程时不要硬算加速度。",
+        "结果必须带回原方程检验符号与数量级，必要时用量纲分析排查。",
+        "把易错题的典型模型整理成图卡，考前只看图与关键方程。",
+        "先确定研究对象与参考系，再按“重力 → 弹力 → 摩擦力 → 其他力”的顺序画受力图。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 8579,
+      "order": 27
+    },
+    {
+      "id": "physics-gaokao",
+      "subject": "physics",
+      "name": "高考真题",
+      "icon": "",
+      "featured": false,
+      "hot": true,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用模型法讲透高考真题：对象、过程、状态量与守恒量。",
+      "points": [
+        "结果必须带回原方程检验符号与数量级，必要时用量纲分析排查。",
+        "把高考真题的典型模型整理成图卡，考前只看图与关键方程。",
+        "先确定研究对象与参考系，再按“重力 → 弹力 → 摩擦力 → 其他力”的顺序画受力图。",
+        "把复杂过程拆成若干阶段，标出每个阶段的初末状态与已知量。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 9556,
+      "order": 28
+    },
+    {
+      "id": "physics-niudun",
+      "subject": "physics",
+      "name": "牛顿三定律",
+      "icon": "📕",
+      "featured": true,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "牛顿三定律不是背条文，而是三把解题钥匙。",
+      "points": [
+        "把牛顿三定律的典型模型整理成图卡，考前只看图与关键方程。",
+        "先确定研究对象与参考系，再按“重力 → 弹力 → 摩擦力 → 其他力”的顺序画受力图。",
+        "把复杂过程拆成若干阶段，标出每个阶段的初末状态与已知量。",
+        "优先考虑能量与动量关系，能避开中间过程时不要硬算加速度。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 10533,
+      "order": 29
+    },
+    {
+      "id": "physics-yunbian",
+      "subject": "physics",
+      "name": "匀变速直线运动",
+      "icon": "",
+      "featured": true,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "把匀变速直线运动画成受力图或过程图，再列方程——物理题的通用起点。",
+      "points": [
+        "先确定研究对象与参考系，再按“重力 → 弹力 → 摩擦力 → 其他力”的顺序画受力图。",
+        "把复杂过程拆成若干阶段，标出每个阶段的初末状态与已知量。",
+        "优先考虑能量与动量关系，能避开中间过程时不要硬算加速度。",
+        "结果必须带回原方程检验符号与数量级，必要时用量纲分析排查。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 11510,
+      "order": 30
+    },
+    {
+      "id": "physics-yuanzhou",
+      "subject": "physics",
+      "name": "圆周运动",
+      "icon": "",
+      "featured": true,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用模型法讲透圆周运动：对象、过程、状态量与守恒量。",
+      "points": [
+        "把复杂过程拆成若干阶段，标出每个阶段的初末状态与已知量。",
+        "优先考虑能量与动量关系，能避开中间过程时不要硬算加速度。",
+        "结果必须带回原方程检验符号与数量级，必要时用量纲分析排查。",
+        "把圆周运动的典型模型整理成图卡，考前只看图与关键方程。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 12487,
+      "order": 31
+    },
+    {
+      "id": "physics-dongliang",
+      "subject": "physics",
+      "name": "动量与能量",
+      "icon": "📖",
+      "featured": true,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "动量与能量高频失分点集中在过程拆分与方向判断，本节逐一拆解。",
+      "points": [
+        "优先考虑能量与动量关系，能避开中间过程时不要硬算加速度。",
+        "结果必须带回原方程检验符号与数量级，必要时用量纲分析排查。",
+        "把动量与能量的典型模型整理成图卡，考前只看图与关键方程。",
+        "先确定研究对象与参考系，再按“重力 → 弹力 → 摩擦力 → 其他力”的顺序画受力图。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 13464,
+      "order": 32
+    },
+    {
+      "id": "physics-pingpao",
+      "subject": "physics",
+      "name": "平抛运动",
+      "icon": "",
+      "featured": true,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "把平抛运动画成受力图或过程图，再列方程——物理题的通用起点。",
+      "points": [
+        "结果必须带回原方程检验符号与数量级，必要时用量纲分析排查。",
+        "把平抛运动的典型模型整理成图卡，考前只看图与关键方程。",
+        "先确定研究对象与参考系，再按“重力 → 弹力 → 摩擦力 → 其他力”的顺序画受力图。",
+        "把复杂过程拆成若干阶段，标出每个阶段的初末状态与已知量。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 14441,
+      "order": 33
+    },
+    {
+      "id": "physics-ganying",
+      "subject": "physics",
+      "name": "电磁感应",
+      "icon": "🔥",
+      "featured": true,
+      "hot": true,
+      "grades": [
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用模型法讲透电磁感应：对象、过程、状态量与守恒量。",
+      "points": [
+        "把电磁感应的典型模型整理成图卡，考前只看图与关键方程。",
+        "先确定研究对象与参考系，再按“重力 → 弹力 → 摩擦力 → 其他力”的顺序画受力图。",
+        "把复杂过程拆成若干阶段，标出每个阶段的初末状态与已知量。",
+        "优先考虑能量与动量关系，能避开中间过程时不要硬算加速度。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 15418,
+      "order": 34
+    },
+    {
+      "id": "chemistry-fanying",
+      "subject": "chemistry",
+      "name": "化学反应原理",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用“结构决定性质”的主线串起化学反应原理的常考点。",
+      "points": [
+        "方程式必须配平并标注条件、状态符号，离子方程式注意拆分规则。",
+        "实验题按“目的—原理—装置—操作—现象—结论”六步审题。",
+        "计算题先写守恒关系（质量、电荷、电子得失），再代数据。",
+        "把化学反应原理的易混概念做成对比表，用一句话说清差别。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 16395,
+      "order": 35
+    },
+    {
+      "id": "chemistry-jiegou",
+      "subject": "chemistry",
+      "name": "物质结构与性质",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从微观结构到宏观现象，打通物质结构与性质的因果链。",
+      "points": [
+        "实验题按“目的—原理—装置—操作—现象—结论”六步审题。",
+        "计算题先写守恒关系（质量、电荷、电子得失），再代数据。",
+        "把物质结构与性质的易混概念做成对比表，用一句话说清差别。",
+        "整理常见物质的颜色、气味、溶解性与特征反应，形成条件反射。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 17372,
+      "order": 36
+    },
+    {
+      "id": "chemistry-youji",
+      "subject": "chemistry",
+      "name": "有机化学",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "有机化学的得分点是方程式与实验现象，先记准再谈技巧。",
+      "points": [
+        "计算题先写守恒关系（质量、电荷、电子得失），再代数据。",
+        "把有机化学的易混概念做成对比表，用一句话说清差别。",
+        "整理常见物质的颜色、气味、溶解性与特征反应，形成条件反射。",
+        "方程式必须配平并标注条件、状态符号，离子方程式注意拆分规则。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 18349,
+      "order": 37
+    },
+    {
+      "id": "chemistry-shiyan",
+      "subject": "chemistry",
+      "name": "实验探究",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用“结构决定性质”的主线串起实验探究的常考点。",
+      "points": [
+        "把实验探究的易混概念做成对比表，用一句话说清差别。",
+        "整理常见物质的颜色、气味、溶解性与特征反应，形成条件反射。",
+        "方程式必须配平并标注条件、状态符号，离子方程式注意拆分规则。",
+        "实验题按“目的—原理—装置—操作—现象—结论”六步审题。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 19326,
+      "order": 38
+    },
+    {
+      "id": "chemistry-zhouqi",
+      "subject": "chemistry",
+      "name": "元素周期表",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从微观结构到宏观现象，打通元素周期表的因果链。",
+      "points": [
+        "整理常见物质的颜色、气味、溶解性与特征反应，形成条件反射。",
+        "方程式必须配平并标注条件、状态符号，离子方程式注意拆分规则。",
+        "实验题按“目的—原理—装置—操作—现象—结论”六步审题。",
+        "计算题先写守恒关系（质量、电荷、电子得失），再代数据。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 20303,
+      "order": 39
+    },
+    {
+      "id": "chemistry-jisuan",
+      "subject": "chemistry",
+      "name": "化学计算",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "化学计算的得分点是方程式与实验现象，先记准再谈技巧。",
+      "points": [
+        "方程式必须配平并标注条件、状态符号，离子方程式注意拆分规则。",
+        "实验题按“目的—原理—装置—操作—现象—结论”六步审题。",
+        "计算题先写守恒关系（质量、电荷、电子得失），再代数据。",
+        "把化学计算的易混概念做成对比表，用一句话说清差别。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 21280,
+      "order": 40
+    },
+    {
+      "id": "chemistry-tuiduan",
+      "subject": "chemistry",
+      "name": "推断题技巧",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用“结构决定性质”的主线串起推断题技巧的常考点。",
+      "points": [
+        "实验题按“目的—原理—装置—操作—现象—结论”六步审题。",
+        "计算题先写守恒关系（质量、电荷、电子得失），再代数据。",
+        "把推断题技巧的易混概念做成对比表，用一句话说清差别。",
+        "整理常见物质的颜色、气味、溶解性与特征反应，形成条件反射。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 22257,
+      "order": 41
+    },
+    {
+      "id": "chemistry-fangcheng",
+      "subject": "chemistry",
+      "name": "化学方程式",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "必背方程式清单与配平技巧，化学大题的第一道门槛。",
+      "points": [
+        "计算题先写守恒关系（质量、电荷、电子得失），再代数据。",
+        "把化学方程式的易混概念做成对比表，用一句话说清差别。",
+        "整理常见物质的颜色、气味、溶解性与特征反应，形成条件反射。",
+        "方程式必须配平并标注条件、状态符号，离子方程式注意拆分规则。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 23234,
+      "order": 42
+    },
+    {
+      "id": "chemistry-gaokao",
+      "subject": "chemistry",
+      "name": "高考真题",
+      "icon": "",
+      "featured": false,
+      "hot": true,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "高考真题的得分点是方程式与实验现象，先记准再谈技巧。",
+      "points": [
+        "把高考真题的易混概念做成对比表，用一句话说清差别。",
+        "整理常见物质的颜色、气味、溶解性与特征反应，形成条件反射。",
+        "方程式必须配平并标注条件、状态符号，离子方程式注意拆分规则。",
+        "实验题按“目的—原理—装置—操作—现象—结论”六步审题。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 3211,
+      "order": 43
+    },
+    {
+      "id": "biology-xibao",
+      "subject": "biology",
+      "name": "细胞与分子",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "细胞结构、物质运输与酶促反应，生物得分的第一块拼图。",
+      "points": [
+        "把细胞与分子与生产生活实例关联，理解比死记更牢。",
+        "先搭概念框架，再填细节：结构 → 功能 → 过程 → 调控 → 意义。",
+        "实验设计题写清自变量、因变量、无关变量与对照设置。",
+        "图表题先看横纵坐标与单位，再描述趋势，最后解释原因。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 4188,
+      "order": 44
+    },
+    {
+      "id": "biology-yichuan",
+      "subject": "biology",
+      "name": "遗传与进化",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用概念图梳理遗传与进化，把零散名词连成过程与调控网络。",
+      "points": [
+        "先搭概念框架，再填细节：结构 → 功能 → 过程 → 调控 → 意义。",
+        "实验设计题写清自变量、因变量、无关变量与对照设置。",
+        "图表题先看横纵坐标与单位，再描述趋势，最后解释原因。",
+        "答题使用教材术语，避免口语化表达导致扣分。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 5165,
+      "order": 45
+    },
+    {
+      "id": "biology-wentai",
+      "subject": "biology",
+      "name": "稳态与调节",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "稳态与调节重在理解过程与因果关系，配图记忆效率最高。",
+      "points": [
+        "实验设计题写清自变量、因变量、无关变量与对照设置。",
+        "图表题先看横纵坐标与单位，再描述趋势，最后解释原因。",
+        "答题使用教材术语，避免口语化表达导致扣分。",
+        "把稳态与调节与生产生活实例关联，理解比死记更牢。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 6142,
+      "order": 46
+    },
+    {
+      "id": "biology-huanjing",
+      "subject": "biology",
+      "name": "生物与环境",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从教材原句出发，讲清生物与环境的答题术语与常见设问。",
+      "points": [
+        "图表题先看横纵坐标与单位，再描述趋势，最后解释原因。",
+        "答题使用教材术语，避免口语化表达导致扣分。",
+        "把生物与环境与生产生活实例关联，理解比死记更牢。",
+        "先搭概念框架，再填细节：结构 → 功能 → 过程 → 调控 → 意义。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 7119,
+      "order": 47
+    },
+    {
+      "id": "biology-shiyan",
+      "subject": "biology",
+      "name": "实验设计",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用概念图梳理实验设计，把零散名词连成过程与调控网络。",
+      "points": [
+        "答题使用教材术语，避免口语化表达导致扣分。",
+        "把实验设计与生产生活实例关联，理解比死记更牢。",
+        "先搭概念框架，再填细节：结构 → 功能 → 过程 → 调控 → 意义。",
+        "实验设计题写清自变量、因变量、无关变量与对照设置。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 8096,
+      "order": 48
+    },
+    {
+      "id": "biology-tubiao",
+      "subject": "biology",
+      "name": "图表分析",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "图表分析重在理解过程与因果关系，配图记忆效率最高。",
+      "points": [
+        "把图表分析与生产生活实例关联，理解比死记更牢。",
+        "先搭概念框架，再填细节：结构 → 功能 → 过程 → 调控 → 意义。",
+        "实验设计题写清自变量、因变量、无关变量与对照设置。",
+        "图表题先看横纵坐标与单位，再描述趋势，最后解释原因。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 9073,
+      "order": 49
+    },
+    {
+      "id": "biology-bixiu",
+      "subject": "biology",
+      "name": "必修拓展",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从教材原句出发，讲清必修拓展的答题术语与常见设问。",
+      "points": [
+        "先搭概念框架，再填细节：结构 → 功能 → 过程 → 调控 → 意义。",
+        "实验设计题写清自变量、因变量、无关变量与对照设置。",
+        "图表题先看横纵坐标与单位，再描述趋势，最后解释原因。",
+        "答题使用教材术语，避免口语化表达导致扣分。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 10050,
+      "order": 50
+    },
+    {
+      "id": "biology-gaokao",
+      "subject": "biology",
+      "name": "高考真题",
+      "icon": "",
+      "featured": false,
+      "hot": true,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用概念图梳理高考真题，把零散名词连成过程与调控网络。",
+      "points": [
+        "实验设计题写清自变量、因变量、无关变量与对照设置。",
+        "图表题先看横纵坐标与单位，再描述趋势，最后解释原因。",
+        "答题使用教材术语，避免口语化表达导致扣分。",
+        "把高考真题与生产生活实例关联，理解比死记更牢。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 11027,
+      "order": 51
+    },
+    {
+      "id": "biology-guanghe",
+      "subject": "biology",
+      "name": "光合作用",
+      "icon": "📕",
+      "featured": true,
+      "hot": false,
+      "grades": [
+        "grade1"
+      ],
+      "brief": "光合作用重在理解过程与因果关系，配图记忆效率最高。",
+      "points": [
+        "图表题先看横纵坐标与单位，再描述趋势，最后解释原因。",
+        "答题使用教材术语，避免口语化表达导致扣分。",
+        "把光合作用与生产生活实例关联，理解比死记更牢。",
+        "先搭概念框架，再填细节：结构 → 功能 → 过程 → 调控 → 意义。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 12004,
+      "order": 52
+    },
+    {
+      "id": "biology-jiyin",
+      "subject": "biology",
+      "name": "基因表达",
+      "icon": "",
+      "featured": true,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从教材原句出发，讲清基因表达的答题术语与常见设问。",
+      "points": [
+        "答题使用教材术语，避免口语化表达导致扣分。",
+        "把基因表达与生产生活实例关联，理解比死记更牢。",
+        "先搭概念框架，再填细节：结构 → 功能 → 过程 → 调控 → 意义。",
+        "实验设计题写清自变量、因变量、无关变量与对照设置。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 12981,
+      "order": 53
+    },
+    {
+      "id": "biology-shengtai",
+      "subject": "biology",
+      "name": "生态系统",
+      "icon": "",
+      "featured": true,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用概念图梳理生态系统，把零散名词连成过程与调控网络。",
+      "points": [
+        "把生态系统与生产生活实例关联，理解比死记更牢。",
+        "先搭概念框架，再填细节：结构 → 功能 → 过程 → 调控 → 意义。",
+        "实验设计题写清自变量、因变量、无关变量与对照设置。",
+        "图表题先看横纵坐标与单位，再描述趋势，最后解释原因。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 13958,
+      "order": 54
+    },
+    {
+      "id": "biology-huxi",
+      "subject": "biology",
+      "name": "细胞呼吸",
+      "icon": "📖",
+      "featured": true,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "细胞呼吸重在理解过程与因果关系，配图记忆效率最高。",
+      "points": [
+        "先搭概念框架，再填细节：结构 → 功能 → 过程 → 调控 → 意义。",
+        "实验设计题写清自变量、因变量、无关变量与对照设置。",
+        "图表题先看横纵坐标与单位，再描述趋势，最后解释原因。",
+        "答题使用教材术语，避免口语化表达导致扣分。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 14935,
+      "order": 55
+    },
+    {
+      "id": "biology-jinhua",
+      "subject": "biology",
+      "name": "生物进化",
+      "icon": "",
+      "featured": true,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从教材原句出发，讲清生物进化的答题术语与常见设问。",
+      "points": [
+        "实验设计题写清自变量、因变量、无关变量与对照设置。",
+        "图表题先看横纵坐标与单位，再描述趋势，最后解释原因。",
+        "答题使用教材术语，避免口语化表达导致扣分。",
+        "把生物进化与生产生活实例关联，理解比死记更牢。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 15912,
+      "order": 56
+    },
+    {
+      "id": "biology-qunluo",
+      "subject": "biology",
+      "name": "群落演替",
+      "icon": "",
+      "featured": true,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用概念图梳理群落演替，把零散名词连成过程与调控网络。",
+      "points": [
+        "图表题先看横纵坐标与单位，再描述趋势，最后解释原因。",
+        "答题使用教材术语，避免口语化表达导致扣分。",
+        "把群落演替与生产生活实例关联，理解比死记更牢。",
+        "先搭概念框架，再填细节：结构 → 功能 → 过程 → 调控 → 意义。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 16889,
+      "order": 57
+    },
+    {
+      "id": "biology-yichuan-guilv",
+      "subject": "biology",
+      "name": "遗传规律",
+      "icon": "",
+      "featured": true,
+      "hot": false,
+      "grades": [
+        "grade2",
+        "grade3"
+      ],
+      "brief": "分离定律与自由组合定律的题型全解，概率计算不再靠猜。",
+      "points": [
+        "答题使用教材术语，避免口语化表达导致扣分。",
+        "把遗传规律与生产生活实例关联，理解比死记更牢。",
+        "先搭概念框架，再填细节：结构 → 功能 → 过程 → 调控 → 意义。",
+        "实验设计题写清自变量、因变量、无关变量与对照设置。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 17866,
+      "order": 58
+    },
+    {
+      "id": "biology-shiyan-hot",
+      "subject": "biology",
+      "name": "实验设计",
+      "icon": "🔥",
+      "featured": true,
+      "hot": true,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从教材原句出发，讲清实验设计的答题术语与常见设问。",
+      "points": [
+        "把实验设计与生产生活实例关联，理解比死记更牢。",
+        "先搭概念框架，再填细节：结构 → 功能 → 过程 → 调控 → 意义。",
+        "实验设计题写清自变量、因变量、无关变量与对照设置。",
+        "图表题先看横纵坐标与单位，再描述趋势，最后解释原因。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 18843,
+      "order": 59
+    },
+    {
+      "id": "english-cihui",
+      "subject": "english",
+      "name": "词汇积累",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "高频词 + 熟词僻义 + 构词法，30 天把词汇量变成分数。",
+      "points": [
+        "每天固定 15 分钟输入（听或读），保持语感比突击更有效。",
+        "生词按“词根词缀 + 例句 + 搭配”记录，避免只记中文释义。",
+        "做完题统计错误类型：词汇、语法、逻辑、粗心，分别对症。",
+        "写作先列提纲再落笔，注意要点齐全、连接词与高级句式。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 19820,
+      "order": 60
+    },
+    {
+      "id": "english-yufa",
+      "subject": "english",
+      "name": "语法详解",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "语法详解的提分关键在于限时训练 + 错误类型统计。",
+      "points": [
+        "生词按“词根词缀 + 例句 + 搭配”记录，避免只记中文释义。",
+        "做完题统计错误类型：词汇、语法、逻辑、粗心，分别对症。",
+        "写作先列提纲再落笔，注意要点齐全、连接词与高级句式。",
+        "把语法详解的高频表达整理成 10 个可复用句型，反复默写。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 20797,
+      "order": 61
+    },
+    {
+      "id": "english-wanxing",
+      "subject": "english",
+      "name": "完形填空",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从真题语料出发，拆解完形填空的解题步骤与常见陷阱。",
+      "points": [
+        "做完题统计错误类型：词汇、语法、逻辑、粗心，分别对症。",
+        "写作先列提纲再落笔，注意要点齐全、连接词与高级句式。",
+        "把完形填空的高频表达整理成 10 个可复用句型，反复默写。",
+        "每天固定 15 分钟输入（听或读），保持语感比突击更有效。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 21774,
+      "order": 62
+    },
+    {
+      "id": "english-yuedu",
+      "subject": "english",
+      "name": "阅读理解",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用“词—句—篇”三层法练阅读理解，把输入转成输出能力。",
+      "points": [
+        "写作先列提纲再落笔，注意要点齐全、连接词与高级句式。",
+        "把阅读理解的高频表达整理成 10 个可复用句型，反复默写。",
+        "每天固定 15 分钟输入（听或读），保持语感比突击更有效。",
+        "生词按“词根词缀 + 例句 + 搭配”记录，避免只记中文释义。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 22751,
+      "order": 63
+    },
+    {
+      "id": "english-qixuanwu",
+      "subject": "english",
+      "name": "七选五",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "七选五的提分关键在于限时训练 + 错误类型统计。",
+      "points": [
+        "把七选五的高频表达整理成 10 个可复用句型，反复默写。",
+        "每天固定 15 分钟输入（听或读），保持语感比突击更有效。",
+        "生词按“词根词缀 + 例句 + 搭配”记录，避免只记中文释义。",
+        "做完题统计错误类型：词汇、语法、逻辑、粗心，分别对症。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 23728,
+      "order": 64
+    },
+    {
+      "id": "english-shumian",
+      "subject": "english",
+      "name": "书面表达",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从真题语料出发，拆解书面表达的解题步骤与常见陷阱。",
+      "points": [
+        "每天固定 15 分钟输入（听或读），保持语感比突击更有效。",
+        "生词按“词根词缀 + 例句 + 搭配”记录，避免只记中文释义。",
+        "做完题统计错误类型：词汇、语法、逻辑、粗心，分别对症。",
+        "写作先列提纲再落笔，注意要点齐全、连接词与高级句式。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 3705,
+      "order": 65
+    },
+    {
+      "id": "english-tingli",
+      "subject": "english",
+      "name": "听力训练",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用“词—句—篇”三层法练听力训练，把输入转成输出能力。",
+      "points": [
+        "生词按“词根词缀 + 例句 + 搭配”记录，避免只记中文释义。",
+        "做完题统计错误类型：词汇、语法、逻辑、粗心，分别对症。",
+        "写作先列提纲再落笔，注意要点齐全、连接词与高级句式。",
+        "把听力训练的高频表达整理成 10 个可复用句型，反复默写。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 4682,
+      "order": 66
+    },
+    {
+      "id": "english-gaiou",
+      "subject": "english",
+      "name": "短文改错",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "短文改错的提分关键在于限时训练 + 错误类型统计。",
+      "points": [
+        "做完题统计错误类型：词汇、语法、逻辑、粗心，分别对症。",
+        "写作先列提纲再落笔，注意要点齐全、连接词与高级句式。",
+        "把短文改错的高频表达整理成 10 个可复用句型，反复默写。",
+        "每天固定 15 分钟输入（听或读），保持语感比突击更有效。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 5659,
+      "order": 67
+    },
+    {
+      "id": "english-duanyu",
+      "subject": "english",
+      "name": "高级短语",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从真题语料出发，拆解高级短语的解题步骤与常见陷阱。",
+      "points": [
+        "写作先列提纲再落笔，注意要点齐全、连接词与高级句式。",
+        "把高级短语的高频表达整理成 10 个可复用句型，反复默写。",
+        "每天固定 15 分钟输入（听或读），保持语感比突击更有效。",
+        "生词按“词根词缀 + 例句 + 搭配”记录，避免只记中文释义。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 6636,
+      "order": 68
+    },
+    {
+      "id": "english-gaokao",
+      "subject": "english",
+      "name": "高考真题",
+      "icon": "",
+      "featured": false,
+      "hot": true,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用“词—句—篇”三层法练高考真题，把输入转成输出能力。",
+      "points": [
+        "把高考真题的高频表达整理成 10 个可复用句型，反复默写。",
+        "每天固定 15 分钟输入（听或读），保持语感比突击更有效。",
+        "生词按“词根词缀 + 例句 + 搭配”记录，避免只记中文释义。",
+        "做完题统计错误类型：词汇、语法、逻辑、粗心，分别对症。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 7613,
+      "order": 69
+    },
+    {
+      "id": "politics-jingji",
+      "subject": "politics",
+      "name": "经济生活",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "经济生活的复习主线是知识框架与时政热点的双向对应。",
+      "points": [
+        "先背框架再填内容：单元—课—框—目四层结构要能默写。",
+        "主观题按“原理 + 材料 + 结论”组织，分点标序号。",
+        "时政热点准备 3 个角度：是什么、为什么、怎么办。",
+        "选择题先排错再择优，注意绝对化表述与主体错位。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 8590,
+      "order": 70
+    },
+    {
+      "id": "politics-zhengzhi",
+      "subject": "politics",
+      "name": "政治生活",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从设问类型切入，讲清政治生活的答题模板与踩分点。",
+      "points": [
+        "主观题按“原理 + 材料 + 结论”组织，分点标序号。",
+        "时政热点准备 3 个角度：是什么、为什么、怎么办。",
+        "选择题先排错再择优，注意绝对化表述与主体错位。",
+        "把政治生活与当年重大会议、政策表述对应起来。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 9567,
+      "order": 71
+    },
+    {
+      "id": "politics-wenhua",
+      "subject": "politics",
+      "name": "文化生活",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用“教材术语 + 时政材料 + 逻辑层次”三要素组织文化生活的答案。",
+      "points": [
+        "时政热点准备 3 个角度：是什么、为什么、怎么办。",
+        "选择题先排错再择优，注意绝对化表述与主体错位。",
+        "把文化生活与当年重大会议、政策表述对应起来。",
+        "先背框架再填内容：单元—课—框—目四层结构要能默写。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 10544,
+      "order": 72
+    },
+    {
+      "id": "politics-zhexue",
+      "subject": "politics",
+      "name": "生活与哲学",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "生活与哲学的复习主线是知识框架与时政热点的双向对应。",
+      "points": [
+        "选择题先排错再择优，注意绝对化表述与主体错位。",
+        "把生活与哲学与当年重大会议、政策表述对应起来。",
+        "先背框架再填内容：单元—课—框—目四层结构要能默写。",
+        "主观题按“原理 + 材料 + 结论”组织，分点标序号。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 11521,
+      "order": 73
+    },
+    {
+      "id": "politics-shizheng",
+      "subject": "politics",
+      "name": "时政热点",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从设问类型切入，讲清时政热点的答题模板与踩分点。",
+      "points": [
+        "把时政热点与当年重大会议、政策表述对应起来。",
+        "先背框架再填内容：单元—课—框—目四层结构要能默写。",
+        "主观题按“原理 + 材料 + 结论”组织，分点标序号。",
+        "时政热点准备 3 个角度：是什么、为什么、怎么办。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 12498,
+      "order": 74
+    },
+    {
+      "id": "politics-moban",
+      "subject": "politics",
+      "name": "主观题模板",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用“教材术语 + 时政材料 + 逻辑层次”三要素组织主观题模板的答案。",
+      "points": [
+        "先背框架再填内容：单元—课—框—目四层结构要能默写。",
+        "主观题按“原理 + 材料 + 结论”组织，分点标序号。",
+        "时政热点准备 3 个角度：是什么、为什么、怎么办。",
+        "选择题先排错再择优，注意绝对化表述与主体错位。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 13475,
+      "order": 75
+    },
+    {
+      "id": "politics-xuanze",
+      "subject": "politics",
+      "name": "选择题技巧",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "选择题技巧的复习主线是知识框架与时政热点的双向对应。",
+      "points": [
+        "主观题按“原理 + 材料 + 结论”组织，分点标序号。",
+        "时政热点准备 3 个角度：是什么、为什么、怎么办。",
+        "选择题先排错再择优，注意绝对化表述与主体错位。",
+        "把选择题技巧与当年重大会议、政策表述对应起来。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 14452,
+      "order": 76
+    },
+    {
+      "id": "politics-gaokao",
+      "subject": "politics",
+      "name": "高考真题",
+      "icon": "",
+      "featured": false,
+      "hot": true,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从设问类型切入，讲清高考真题的答题模板与踩分点。",
+      "points": [
+        "时政热点准备 3 个角度：是什么、为什么、怎么办。",
+        "选择题先排错再择优，注意绝对化表述与主体错位。",
+        "把高考真题与当年重大会议、政策表述对应起来。",
+        "先背框架再填内容：单元—课—框—目四层结构要能默写。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 15429,
+      "order": 77
+    },
+    {
+      "id": "history-zhongguo-gudai",
+      "subject": "history",
+      "name": "中国古代史",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用时间轴与阶段特征锁定中国古代史，让史料题有处落脚。",
+      "points": [
+        "比较题先列比较项，再逐项对照，避免写成两段流水账。",
+        "把中国古代史的阶段特征压缩成三句话，考前反复复述。",
+        "先画时间轴，标出阶段划分与关键事件，形成时空坐标。",
+        "史料题先判断史料类型与立场，再提取信息，最后结合所学。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 16406,
+      "order": 78
+    },
+    {
+      "id": "history-zhongguo-jindai",
+      "subject": "history",
+      "name": "中国近现代史",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "中国近现代史的关键是“背景—过程—影响”的因果链。",
+      "points": [
+        "把中国近现代史的阶段特征压缩成三句话，考前反复复述。",
+        "先画时间轴，标出阶段划分与关键事件，形成时空坐标。",
+        "史料题先判断史料类型与立场，再提取信息，最后结合所学。",
+        "影响类设问从政治、经济、思想文化、国际关系多维展开。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 17383,
+      "order": 79
+    },
+    {
+      "id": "history-shijie-gudai",
+      "subject": "history",
+      "name": "世界古代史",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从史料实证出发，训练世界古代史的信息提取与比较能力。",
+      "points": [
+        "先画时间轴，标出阶段划分与关键事件，形成时空坐标。",
+        "史料题先判断史料类型与立场，再提取信息，最后结合所学。",
+        "影响类设问从政治、经济、思想文化、国际关系多维展开。",
+        "比较题先列比较项，再逐项对照，避免写成两段流水账。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 18360,
+      "order": 80
+    },
+    {
+      "id": "history-shijie-jindai",
+      "subject": "history",
+      "name": "世界近现代史",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用时间轴与阶段特征锁定世界近现代史，让史料题有处落脚。",
+      "points": [
+        "史料题先判断史料类型与立场，再提取信息，最后结合所学。",
+        "影响类设问从政治、经济、思想文化、国际关系多维展开。",
+        "比较题先列比较项，再逐项对照，避免写成两段流水账。",
+        "把世界近现代史的阶段特征压缩成三句话，考前反复复述。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 19337,
+      "order": 81
+    },
+    {
+      "id": "history-shiliao",
+      "subject": "history",
+      "name": "史料分析",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "史料分析的关键是“背景—过程—影响”的因果链。",
+      "points": [
+        "影响类设问从政治、经济、思想文化、国际关系多维展开。",
+        "比较题先列比较项，再逐项对照，避免写成两段流水账。",
+        "把史料分析的阶段特征压缩成三句话，考前反复复述。",
+        "先画时间轴，标出阶段划分与关键事件，形成时空坐标。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 20314,
+      "order": 82
+    },
+    {
+      "id": "history-shikong",
+      "subject": "history",
+      "name": "时空坐标",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "从史料实证出发，训练时空坐标的信息提取与比较能力。",
+      "points": [
+        "比较题先列比较项，再逐项对照，避免写成两段流水账。",
+        "把时空坐标的阶段特征压缩成三句话，考前反复复述。",
+        "先画时间轴，标出阶段划分与关键事件，形成时空坐标。",
+        "史料题先判断史料类型与立场，再提取信息，最后结合所学。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 21291,
+      "order": 83
+    },
+    {
+      "id": "history-kaodian",
+      "subject": "history",
+      "name": "高频考点",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用时间轴与阶段特征锁定高频考点，让史料题有处落脚。",
+      "points": [
+        "把高频考点的阶段特征压缩成三句话，考前反复复述。",
+        "先画时间轴，标出阶段划分与关键事件，形成时空坐标。",
+        "史料题先判断史料类型与立场，再提取信息，最后结合所学。",
+        "影响类设问从政治、经济、思想文化、国际关系多维展开。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 22268,
+      "order": 84
+    },
+    {
+      "id": "history-gaokao",
+      "subject": "history",
+      "name": "高考真题",
+      "icon": "",
+      "featured": false,
+      "hot": true,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "高考真题的关键是“背景—过程—影响”的因果链。",
+      "points": [
+        "先画时间轴，标出阶段划分与关键事件，形成时空坐标。",
+        "史料题先判断史料类型与立场，再提取信息，最后结合所学。",
+        "影响类设问从政治、经济、思想文化、国际关系多维展开。",
+        "比较题先列比较项，再逐项对照，避免写成两段流水账。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 23245,
+      "order": 85
+    },
+    {
+      "id": "geography-diqiu",
+      "subject": "geography",
+      "name": "地球运动",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用“位置—要素—过程—影响”四步法讲透地球运动。",
+      "points": [
+        "自然地理抓原理（地球运动、大气、水、地貌），人文地理抓区位。",
+        "区位分析从自然、社会经济、技术、环境四方面分点作答。",
+        "注意区域尺度差异，大尺度看规律，小尺度看特殊性。",
+        "把地球运动的典型区域案例整理成一页纸，图与结论配对记。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 3222,
+      "order": 86
+    },
+    {
+      "id": "geography-daqi",
+      "subject": "geography",
+      "name": "大气与水",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "看图先定位、再析因、后评价，大气与水的解题路径非常固定。",
+      "points": [
+        "区位分析从自然、社会经济、技术、环境四方面分点作答。",
+        "注意区域尺度差异，大尺度看规律，小尺度看特殊性。",
+        "把大气与水的典型区域案例整理成一页纸，图与结论配对记。",
+        "读图先看图名、图例、经纬度与等值线数值，再提取要素。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 4199,
+      "order": 87
+    },
+    {
+      "id": "geography-dimao",
+      "subject": "geography",
+      "name": "地貌与地质",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "地貌与地质重在原理迁移：把自然与人文要素放进同一张图。",
+      "points": [
+        "注意区域尺度差异，大尺度看规律，小尺度看特殊性。",
+        "把地貌与地质的典型区域案例整理成一页纸，图与结论配对记。",
+        "读图先看图名、图例、经纬度与等值线数值，再提取要素。",
+        "自然地理抓原理（地球运动、大气、水、地貌），人文地理抓区位。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 5176,
+      "order": 88
+    },
+    {
+      "id": "geography-renkou",
+      "subject": "geography",
+      "name": "人口与城市",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用“位置—要素—过程—影响”四步法讲透人口与城市。",
+      "points": [
+        "把人口与城市的典型区域案例整理成一页纸，图与结论配对记。",
+        "读图先看图名、图例、经纬度与等值线数值，再提取要素。",
+        "自然地理抓原理（地球运动、大气、水、地貌），人文地理抓区位。",
+        "区位分析从自然、社会经济、技术、环境四方面分点作答。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 6153,
+      "order": 89
+    },
+    {
+      "id": "geography-chanye",
+      "subject": "geography",
+      "name": "产业区位",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "看图先定位、再析因、后评价，产业区位的解题路径非常固定。",
+      "points": [
+        "读图先看图名、图例、经纬度与等值线数值，再提取要素。",
+        "自然地理抓原理（地球运动、大气、水、地貌），人文地理抓区位。",
+        "区位分析从自然、社会经济、技术、环境四方面分点作答。",
+        "注意区域尺度差异，大尺度看规律，小尺度看特殊性。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 7130,
+      "order": 90
+    },
+    {
+      "id": "geography-quyu",
+      "subject": "geography",
+      "name": "区域地理",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "区域地理重在原理迁移：把自然与人文要素放进同一张图。",
+      "points": [
+        "自然地理抓原理（地球运动、大气、水、地貌），人文地理抓区位。",
+        "区位分析从自然、社会经济、技术、环境四方面分点作答。",
+        "注意区域尺度差异，大尺度看规律，小尺度看特殊性。",
+        "把区域地理的典型区域案例整理成一页纸，图与结论配对记。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 8107,
+      "order": 91
+    },
+    {
+      "id": "geography-dutu",
+      "subject": "geography",
+      "name": "读图技巧",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用“位置—要素—过程—影响”四步法讲透读图技巧。",
+      "points": [
+        "区位分析从自然、社会经济、技术、环境四方面分点作答。",
+        "注意区域尺度差异，大尺度看规律，小尺度看特殊性。",
+        "把读图技巧的典型区域案例整理成一页纸，图与结论配对记。",
+        "读图先看图名、图例、经纬度与等值线数值，再提取要素。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 9084,
+      "order": 92
+    },
+    {
+      "id": "geography-gaokao",
+      "subject": "geography",
+      "name": "高考真题",
+      "icon": "",
+      "featured": false,
+      "hot": true,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "看图先定位、再析因、后评价，高考真题的解题路径非常固定。",
+      "points": [
+        "注意区域尺度差异，大尺度看规律，小尺度看特殊性。",
+        "把高考真题的典型区域案例整理成一页纸，图与结论配对记。",
+        "读图先看图名、图例、经纬度与等值线数值，再提取要素。",
+        "自然地理抓原理（地球运动、大气、水、地貌），人文地理抓区位。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 10061,
+      "order": 93
+    },
+    {
+      "id": "method-shijian",
+      "subject": "method",
+      "name": "时间管理",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "时间管理的底层逻辑是降低启动成本 + 及时反馈。",
+      "points": [
+        "把时间管理写进日程表，用工具约束而不是靠意志力。",
+        "把大目标拆成 25 分钟能完成的小任务，先开始再优化。",
+        "每天固定时段复盘：完成了什么、卡在哪里、明天先做什么。",
+        "记录真实投入时间，而不是“坐在书桌前的时间”。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 11038,
+      "order": 94
+    },
+    {
+      "id": "method-cuoti",
+      "subject": "method",
+      "name": "错题本方法",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用可量化的方式管理错题本方法，让进步看得见。",
+      "points": [
+        "把大目标拆成 25 分钟能完成的小任务，先开始再优化。",
+        "每天固定时段复盘：完成了什么、卡在哪里、明天先做什么。",
+        "记录真实投入时间，而不是“坐在书桌前的时间”。",
+        "用间隔重复对抗遗忘，第 1、2、4、7、15 天各复习一次。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 12015,
+      "order": 95
+    },
+    {
+      "id": "method-jiyi",
+      "subject": "method",
+      "name": "记忆曲线",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "把记忆曲线落成每天可执行的动作，而不是一句口号。",
+      "points": [
+        "每天固定时段复盘：完成了什么、卡在哪里、明天先做什么。",
+        "记录真实投入时间，而不是“坐在书桌前的时间”。",
+        "用间隔重复对抗遗忘，第 1、2、4、7、15 天各复习一次。",
+        "把记忆曲线写进日程表，用工具约束而不是靠意志力。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 12992,
+      "order": 96
+    },
+    {
+      "id": "method-fanqie",
+      "subject": "method",
+      "name": "番茄工作法",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "25 分钟专注 + 5 分钟休息，把注意力当成肌肉来训练。",
+      "points": [
+        "记录真实投入时间，而不是“坐在书桌前的时间”。",
+        "用间隔重复对抗遗忘，第 1、2、4、7、15 天各复习一次。",
+        "把番茄工作法写进日程表，用工具约束而不是靠意志力。",
+        "把大目标拆成 25 分钟能完成的小任务，先开始再优化。"
+      ],
+      "video": "/media/video-jellyfish.mp4",
+      "duration": 10,
+      "views": 13969,
+      "order": 97
+    },
+    {
+      "id": "method-celue",
+      "subject": "method",
+      "name": "考试策略",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "用可量化的方式管理考试策略，让进步看得见。",
+      "points": [
+        "用间隔重复对抗遗忘，第 1、2、4、7、15 天各复习一次。",
+        "把考试策略写进日程表，用工具约束而不是靠意志力。",
+        "把大目标拆成 25 分钟能完成的小任务，先开始再优化。",
+        "每天固定时段复盘：完成了什么、卡在哪里、明天先做什么。"
+      ],
+      "video": "/media/video-bunny.mp4",
+      "duration": 10,
+      "views": 14946,
+      "order": 98
+    },
+    {
+      "id": "method-xintai",
+      "subject": "method",
+      "name": "心态调整",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "把心态调整落成每天可执行的动作，而不是一句口号。",
+      "points": [
+        "把心态调整写进日程表，用工具约束而不是靠意志力。",
+        "把大目标拆成 25 分钟能完成的小任务，先开始再优化。",
+        "每天固定时段复盘：完成了什么、卡在哪里、明天先做什么。",
+        "记录真实投入时间，而不是“坐在书桌前的时间”。"
+      ],
+      "video": "/media/video-flower.mp4",
+      "duration": 5,
+      "views": 15923,
+      "order": 99
+    },
+    {
+      "id": "method-gongju",
+      "subject": "method",
+      "name": "效率工具",
+      "icon": "",
+      "featured": false,
+      "hot": false,
+      "grades": [
+        "grade1",
+        "grade2",
+        "grade3",
+        "gaokao"
+      ],
+      "brief": "效率工具的底层逻辑是降低启动成本 + 及时反馈。",
+      "points": [
+        "把大目标拆成 25 分钟能完成的小任务，先开始再优化。",
+        "每天固定时段复盘：完成了什么、卡在哪里、明天先做什么。",
+        "记录真实投入时间，而不是“坐在书桌前的时间”。",
+        "用间隔重复对抗遗忘，第 1、2、4、7、15 天各复习一次。"
+      ],
+      "video": "/media/video-sintel.mp4",
+      "duration": 52,
+      "views": 16900,
+      "order": 100
+    }
+  ],
+  "ads": [
+    {
+      "id": "ad-force",
+      "title": "受力分析",
+      "subtitle": "专题突破",
+      "tagColor": "#e5484d",
+      "video": "/media/video-jellyfish.mp4",
+      "poster": "/media/poster-force.svg",
+      "link": "/topic/physics-lixue",
+      "side": "left",
+      "subject": "physics"
+    },
+    {
+      "id": "ad-circuit",
+      "title": "电路分析",
+      "subtitle": "方法精讲",
+      "tagColor": "#b45bff",
+      "video": "/media/video-sintel.mp4",
+      "poster": "/media/poster-circuit.svg",
+      "link": "/topic/physics-dianci",
+      "side": "right",
+      "subject": "physics"
+    },
+    {
+      "id": "ad-cell",
+      "title": "细胞结构",
+      "subtitle": "图解速记",
+      "tagColor": "#1fb6a6",
+      "video": "/media/video-flower.mp4",
+      "poster": "/media/poster-cell.svg",
+      "link": "/topic/biology-xibao",
+      "side": "left",
+      "subject": "biology"
+    },
+    {
+      "id": "ad-dna",
+      "title": "遗传规律",
+      "subtitle": "解题技巧",
+      "tagColor": "#e0539a",
+      "video": "/media/video-bunny.mp4",
+      "poster": "/media/poster-dna.svg",
+      "link": "/topic/biology-yichuan-guilv",
+      "side": "right",
+      "subject": "biology"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "q-math-1",
+      "subject": "math",
+      "topic": "math-jihe",
+      "stem": "已知集合 A={1,2,3}，B={2,3,4}，则 A∩B=？",
+      "options": [
+        "{1,2}",
+        "{2,3}",
+        "{3,4}",
+        "{1,4}"
+      ],
+      "answer": 1,
+      "explain": "交集取两个集合共有的元素，只有 2 和 3。"
+    },
+    {
+      "id": "q-math-2",
+      "subject": "math",
+      "topic": "math-shulie",
+      "stem": "等差数列中 a₁=2，公差 d=3，则 a₁₀=？",
+      "options": [
+        "27",
+        "29",
+        "32",
+        "30"
+      ],
+      "answer": 1,
+      "explain": "a₁₀ = a₁ + 9d = 2 + 27 = 29。"
+    },
+    {
+      "id": "q-math-3",
+      "subject": "math",
+      "topic": "math-jihe",
+      "stem": "函数 f(x)=x²-4x+3 的最小值为？",
+      "options": [
+        "-2",
+        "-1",
+        "0",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "配方得 (x-2)²-1，故最小值为 -1。"
+    },
+    {
+      "id": "q-math-4",
+      "subject": "math",
+      "topic": "math-sanjiao",
+      "stem": "sin30° + cos60° 的值是？",
+      "options": [
+        "0",
+        "1/2",
+        "1",
+        "√3/2"
+      ],
+      "answer": 2,
+      "explain": "sin30°=1/2，cos60°=1/2，相加为 1。"
+    },
+    {
+      "id": "q-math-5",
+      "subject": "math",
+      "topic": "math-jiexi",
+      "stem": "抛物线 y²=4x 的焦点坐标是？",
+      "options": [
+        "(0,1)",
+        "(1,0)",
+        "(2,0)",
+        "(0,2)"
+      ],
+      "answer": 1,
+      "explain": "y²=2px 中 2p=4，p=2，焦点为 (p/2,0)=(1,0)。"
+    },
+    {
+      "id": "q-phy-1",
+      "subject": "physics",
+      "topic": "physics-lixue",
+      "stem": "质量为 2kg 的物体受到 4N 的合外力，其加速度为？",
+      "options": [
+        "0.5 m/s²",
+        "2 m/s²",
+        "4 m/s²",
+        "8 m/s²"
+      ],
+      "answer": 1,
+      "explain": "由牛顿第二定律 a=F/m=4/2=2 m/s²。"
+    },
+    {
+      "id": "q-phy-2",
+      "subject": "physics",
+      "topic": "physics-pingpao",
+      "stem": "平抛运动在水平方向上的分运动是？",
+      "options": [
+        "匀加速直线运动",
+        "匀速直线运动",
+        "自由落体运动",
+        "匀速圆周运动"
+      ],
+      "answer": 1,
+      "explain": "平抛水平方向不受力，做匀速直线运动。"
+    },
+    {
+      "id": "q-phy-3",
+      "subject": "physics",
+      "topic": "physics-ganying",
+      "stem": "判断感应电流方向所依据的定律是？",
+      "options": [
+        "安培定则",
+        "楞次定律",
+        "欧姆定律",
+        "库仑定律"
+      ],
+      "answer": 1,
+      "explain": "感应电流方向由楞次定律判断：阻碍磁通量的变化。"
+    },
+    {
+      "id": "q-phy-4",
+      "subject": "physics",
+      "topic": "physics-yuanzhou",
+      "stem": "匀速圆周运动中，向心力的方向始终？",
+      "options": [
+        "沿速度方向",
+        "背离圆心",
+        "指向圆心",
+        "与速度垂直且指向外侧"
+      ],
+      "answer": 2,
+      "explain": "向心力始终指向圆心，只改变速度方向。"
+    },
+    {
+      "id": "q-phy-5",
+      "subject": "physics",
+      "topic": "physics-guangxue",
+      "stem": "光在真空中的传播速度约为？",
+      "options": [
+        "3×10⁶ m/s",
+        "3×10⁷ m/s",
+        "3×10⁸ m/s",
+        "3×10⁹ m/s"
+      ],
+      "answer": 2,
+      "explain": "真空中光速 c≈3.0×10⁸ m/s。"
+    },
+    {
+      "id": "q-chem-1",
+      "subject": "chemistry",
+      "topic": "chemistry-zhouqi",
+      "stem": "元素周期表中第 17 族元素被称为？",
+      "options": [
+        "碱金属",
+        "卤族元素",
+        "稀有气体",
+        "过渡元素"
+      ],
+      "answer": 1,
+      "explain": "第 17 族（ⅦA）为卤族元素，最外层 7 个电子。"
+    },
+    {
+      "id": "q-chem-2",
+      "subject": "chemistry",
+      "topic": "chemistry-youji",
+      "stem": "有机物中碳原子通常形成的共价键数目是？",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "碳有 4 个价电子，通常形成 4 个共价键。"
+    },
+    {
+      "id": "q-chem-3",
+      "subject": "chemistry",
+      "topic": "chemistry-fanying",
+      "stem": "酸碱中和反应的产物一般是？",
+      "options": [
+        "盐和水",
+        "酸和碱",
+        "盐和氢气",
+        "氧化物和水"
+      ],
+      "answer": 0,
+      "explain": "H⁺ + OH⁻ → H₂O，同时生成盐。"
+    },
+    {
+      "id": "q-chem-4",
+      "subject": "chemistry",
+      "topic": "chemistry-shiyan",
+      "stem": "电解水实验中，与电源正极相连的电极产生？",
+      "options": [
+        "氢气",
+        "氧气",
+        "氯气",
+        "二氧化碳"
+      ],
+      "answer": 1,
+      "explain": "正极发生氧化反应生成氧气，体积比约为 1:2。"
+    },
+    {
+      "id": "q-chem-5",
+      "subject": "chemistry",
+      "topic": "chemistry-jisuan",
+      "stem": "摩尔质量的单位是？",
+      "options": [
+        "g",
+        "mol",
+        "g/mol",
+        "mol/L"
+      ],
+      "answer": 2,
+      "explain": "摩尔质量表示 1 mol 物质的质量，单位为 g/mol。"
+    },
+    {
+      "id": "q-bio-1",
+      "subject": "biology",
+      "topic": "biology-huxi",
+      "stem": "有氧呼吸的主要场所是？",
+      "options": [
+        "细胞质基质",
+        "线粒体",
+        "叶绿体",
+        "核糖体"
+      ],
+      "answer": 1,
+      "explain": "有氧呼吸第二、三阶段在线粒体中进行。"
+    },
+    {
+      "id": "q-bio-2",
+      "subject": "biology",
+      "topic": "biology-guanghe",
+      "stem": "光合作用释放的氧气来自？",
+      "options": [
+        "二氧化碳",
+        "水",
+        "葡萄糖",
+        "ATP"
+      ],
+      "answer": 1,
+      "explain": "光反应中水光解产生氧气，同位素标记实验已证明。"
+    },
+    {
+      "id": "q-bio-3",
+      "subject": "biology",
+      "topic": "biology-yichuan",
+      "stem": "DNA 双螺旋结构模型的提出者是？",
+      "options": [
+        "孟德尔",
+        "摩尔根",
+        "沃森和克里克",
+        "达尔文"
+      ],
+      "answer": 2,
+      "explain": "1953 年沃森与克里克提出 DNA 双螺旋结构模型。"
+    },
+    {
+      "id": "q-bio-4",
+      "subject": "biology",
+      "topic": "biology-yichuan",
+      "stem": "基因是有遗传效应的 DNA 片段，其基本组成单位是？",
+      "options": [
+        "氨基酸",
+        "脱氧核苷酸",
+        "核糖核苷酸",
+        "葡萄糖"
+      ],
+      "answer": 1,
+      "explain": "基因的基本单位是脱氧核苷酸。"
+    },
+    {
+      "id": "q-bio-5",
+      "subject": "biology",
+      "topic": "biology-shengtai",
+      "stem": "生态系统能量流动的特点是？",
+      "options": [
+        "循环流动、逐级递增",
+        "单向流动、逐级递减",
+        "双向流动、保持恒定",
+        "随机流动、无规律"
+      ],
+      "answer": 1,
+      "explain": "能量沿食物链单向流动，逐级递减，传递效率约 10%~20%。"
+    },
+    {
+      "id": "q-eng-1",
+      "subject": "english",
+      "topic": "english-cihui",
+      "stem": "He ___ to school every day.",
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "gone"
+      ],
+      "answer": 1,
+      "explain": "一般现在时第三人称单数，动词加 -es。"
+    },
+    {
+      "id": "q-eng-2",
+      "subject": "english",
+      "topic": "english-yufa",
+      "stem": "The past participle of \"write\" is ___.",
+      "options": [
+        "wrote",
+        "writed",
+        "written",
+        "writing"
+      ],
+      "answer": 2,
+      "explain": "write - wrote - written。"
+    },
+    {
+      "id": "q-eng-3",
+      "subject": "english",
+      "topic": "english-yufa",
+      "stem": "Not only the students but also the teacher ___ present at the meeting.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "be"
+      ],
+      "answer": 1,
+      "explain": "not only...but also 连接主语时，谓语与靠近的主语 teacher 一致。"
+    },
+    {
+      "id": "q-eng-4",
+      "subject": "english",
+      "topic": "english-yuedu",
+      "stem": "This is the book ___ I bought yesterday.",
+      "options": [
+        "who",
+        "what",
+        "that",
+        "whose"
+      ],
+      "answer": 2,
+      "explain": "先行词为物，定语从句用 that 或 which 引导。"
+    },
+    {
+      "id": "q-eng-5",
+      "subject": "english",
+      "topic": "english-cihui",
+      "stem": "The word \"abandon\" most probably means ___.",
+      "options": [
+        "give up",
+        "pick up",
+        "look up",
+        "set up"
+      ],
+      "answer": 0,
+      "explain": "abandon 意为“放弃、抛弃”。"
+    },
+    {
+      "id": "q-chi-1",
+      "subject": "chinese",
+      "topic": "chinese-gushi",
+      "stem": "“先天下之忧而忧，后天下之乐而乐”出自？",
+      "options": [
+        "《醉翁亭记》",
+        "《岳阳楼记》",
+        "《出师表》",
+        "《滕王阁序》"
+      ],
+      "answer": 1,
+      "explain": "出自范仲淹《岳阳楼记》。"
+    },
+    {
+      "id": "q-chi-2",
+      "subject": "chinese",
+      "topic": "chinese-gushi",
+      "stem": "“会当凌绝顶”的下一句是？",
+      "options": [
+        "一览众山小",
+        "孤帆远影碧空尽",
+        "唯见长江天际流",
+        "不畏浮云遮望眼"
+      ],
+      "answer": 0,
+      "explain": "杜甫《望岳》：“会当凌绝顶，一览众山小。”"
+    },
+    {
+      "id": "q-chi-3",
+      "subject": "chinese",
+      "topic": "chinese-yuyan",
+      "stem": "成语“目不暇接”的意思是？",
+      "options": [
+        "眼睛看不清",
+        "东西太多来不及看",
+        "注意力不集中",
+        "目光短浅"
+      ],
+      "answer": 1,
+      "explain": "形容东西太多，眼睛看不过来。"
+    },
+    {
+      "id": "q-chi-4",
+      "subject": "chinese",
+      "topic": "chinese-changshi",
+      "stem": "《红楼梦》的作者是？",
+      "options": [
+        "罗贯中",
+        "施耐庵",
+        "曹雪芹",
+        "吴承恩"
+      ],
+      "answer": 2,
+      "explain": "《红楼梦》前八十回作者为曹雪芹。"
+    },
+    {
+      "id": "q-chi-5",
+      "subject": "chinese",
+      "topic": "chinese-wenyan",
+      "stem": "“予独爱莲之出淤泥而不染”中“之”的用法是？",
+      "options": [
+        "代词，它",
+        "助词，取消句子独立性",
+        "动词，到",
+        "助词，的"
+      ],
+      "answer": 1,
+      "explain": "主谓之间用“之”，取消句子独立性。"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "f1",
+      "category": "数学",
+      "name": "一元二次方程求根",
+      "expr": "x = (-b ± √(b²-4ac)) / 2a",
+      "note": "判别式 Δ=b²-4ac"
+    },
+    {
+      "id": "f2",
+      "category": "数学",
+      "name": "等差通项",
+      "expr": "aₙ = a₁ + (n-1)d",
+      "note": "前 n 项和 Sn = n(a₁+aₙ)/2"
+    },
+    {
+      "id": "f3",
+      "category": "数学",
+      "name": "等比通项",
+      "expr": "aₙ = a₁·qⁿ⁻¹",
+      "note": "Sn = a₁(1-qⁿ)/(1-q)，q≠1"
+    },
+    {
+      "id": "f4",
+      "category": "数学",
+      "name": "两角和正弦",
+      "expr": "sin(α+β) = sinαcosβ + cosαsinβ",
+      "note": "余弦、正切公式成对记忆"
+    },
+    {
+      "id": "f5",
+      "category": "数学",
+      "name": "导数幂函数",
+      "expr": "(xⁿ)′ = n·xⁿ⁻¹",
+      "note": "(sinx)′=cosx, (eˣ)′=eˣ"
+    },
+    {
+      "id": "f6",
+      "category": "数学",
+      "name": "点到直线距离",
+      "expr": "d = |Ax₀+By₀+C| / √(A²+B²)",
+      "note": "直线 Ax+By+C=0"
+    },
+    {
+      "id": "f7",
+      "category": "数学",
+      "name": "圆的方程",
+      "expr": "(x-a)² + (y-b)² = r²",
+      "note": "圆心 (a,b)，半径 r"
+    },
+    {
+      "id": "f8",
+      "category": "物理",
+      "name": "匀变速速度",
+      "expr": "v = v₀ + at",
+      "note": "位移 x = v₀t + ½at²"
+    },
+    {
+      "id": "f9",
+      "category": "物理",
+      "name": "牛顿第二定律",
+      "expr": "F合 = ma",
+      "note": "方向与合外力一致"
+    },
+    {
+      "id": "f10",
+      "category": "物理",
+      "name": "动能定理",
+      "expr": "W合 = ½mv² - ½mv₀²",
+      "note": "合外力做功等于动能变化"
+    },
+    {
+      "id": "f11",
+      "category": "物理",
+      "name": "动量守恒",
+      "expr": "m₁v₁ + m₂v₂ = m₁v₁′ + m₂v₂′",
+      "note": "系统合外力为零时成立"
+    },
+    {
+      "id": "f12",
+      "category": "物理",
+      "name": "万有引力",
+      "expr": "F = G·m₁m₂ / r²",
+      "note": "G = 6.67×10⁻¹¹ N·m²/kg²"
+    },
+    {
+      "id": "f13",
+      "category": "物理",
+      "name": "电场强度",
+      "expr": "E = F/q",
+      "note": "匀强电场 E = U/d"
+    },
+    {
+      "id": "f14",
+      "category": "物理",
+      "name": "法拉第电磁感应",
+      "expr": "E = n·ΔΦ/Δt",
+      "note": "n 为线圈匝数"
+    },
+    {
+      "id": "f15",
+      "category": "物理",
+      "name": "欧姆定律",
+      "expr": "I = U/R",
+      "note": "闭合电路 I = E/(R+r)"
+    },
+    {
+      "id": "f16",
+      "category": "化学",
+      "name": "物质的量",
+      "expr": "n = m / M = N / Nₐ = V / Vm",
+      "note": "标准状况 Vm = 22.4 L/mol"
+    },
+    {
+      "id": "f17",
+      "category": "化学",
+      "name": "物质的量浓度",
+      "expr": "c = n / V",
+      "note": "V 单位为 L"
+    },
+    {
+      "id": "f18",
+      "category": "化学",
+      "name": "pH 计算",
+      "expr": "pH = -lg[H⁺]",
+      "note": "常温下 pOH = 14 - pH"
+    },
+    {
+      "id": "f19",
+      "category": "生物",
+      "name": "光合作用总反应",
+      "expr": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+      "note": "条件：光照、叶绿体"
+    },
+    {
+      "id": "f20",
+      "category": "生物",
+      "name": "遗传分离定律",
+      "expr": "Aa × Aa → 3A_ : 1aa",
+      "note": "测交比 1:1"
+    }
+  ],
+  "library": [
+    {
+      "id": "doc-math",
+      "title": "高中数学公式速查手册",
+      "subject": "math",
+      "vip": false,
+      "file": "library/math-formulas.md",
+      "desc": "函数、三角、数列、解析几何、导数五大板块常考公式，考前 10 分钟速览。"
+    },
+    {
+      "id": "doc-english",
+      "title": "高考英语高频词汇 300",
+      "subject": "english",
+      "vip": true,
+      "file": "library/english-words.md",
+      "desc": "按主题分类的高频词与熟词僻义，配例句与搭配。"
+    },
+    {
+      "id": "doc-chinese",
+      "title": "文言实词 120 例",
+      "subject": "chinese",
+      "vip": false,
+      "file": "library/chinese-wenyan.md",
+      "desc": "高考大纲 120 个文言实词，释义 + 课内例句 + 迁移练习。"
+    },
+    {
+      "id": "doc-chemistry",
+      "title": "必背化学方程式清单",
+      "subject": "chemistry",
+      "vip": false,
+      "file": "library/chemistry-equations.md",
+      "desc": "无机 + 有机常考方程式，含条件与现象标注。"
+    },
+    {
+      "id": "doc-biology",
+      "title": "生物核心概念手册",
+      "subject": "biology",
+      "vip": true,
+      "file": "library/biology-concepts.md",
+      "desc": "必修 + 选择性必修核心概念与过程图，适合二轮复习。"
+    },
+    {
+      "id": "doc-essay",
+      "title": "作文素材库：人物与金句",
+      "subject": "chinese",
+      "vip": true,
+      "file": "library/essay-material.md",
+      "desc": "20 位人物素材 + 40 条可用金句，按主题分类。"
+    }
+  ]
+}
