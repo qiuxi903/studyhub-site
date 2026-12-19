@@ -7,6 +7,7 @@
 - 正式站点：<https://studying.hutaomu.cn/>
 - Android 客户端：`com.qiuxi.studyhub`，v1.1.0（Android 6.0 及以上）
 - 开发者：邱息
+- 更新日志：见仓库根目录的 `CHANGELOG.md`
 
 ---
 
